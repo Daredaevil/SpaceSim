@@ -1,0 +1,25 @@
+name: Feature or improvement
+about: Propose a focused improvement or discuss a gameplay idea
+labels: enhancement
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or opportunity
+      description: What user or development need would this address?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed approach
+      description: Describe the change or idea. Alternatives are welcome.
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: Scope and trade-offs
+      description: Mention affected Unity assets/packages and any risks or open questions.
+    validations:
+      required: false

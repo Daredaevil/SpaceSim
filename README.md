@@ -1,62 +1,78 @@
 # SpaceSim
 
-A Unity space-simulation project built as an experimental playground for space, exploration, and interactive systems.
+**SpaceSim is an early-stage, open-source Unity project exploring the foundations of a space-simulation experience.** It is currently a project scaffold, not a finished or playable game. The repository is being prepared in public so that its direction, implementation, and future contributions can be developed transparently.
 
-## Project status
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
-SpaceSim is an early-stage public project. It currently serves as a foundation for experimentation and is expected to change significantly as gameplay systems, scenes, and content are developed.
+## Project at a glance
 
-## Current foundation
+- **Engine:** Unity `6000.6.0f1`
+- **Rendering:** High Definition Render Pipeline (HDRP) `17.7.0`
+- **Input:** Unity Input System `1.20.0`
+- **License:** MIT (see [third-party license note](#license-and-third-party-content))
+- **Status:** Early prototype foundation; no complete gameplay loop or release build yet
 
-- Unity `6000.6.0f1`
-- Input System actions asset
-- An outdoor scene for experimentation
-- Project settings and reusable asset organization
-- Editor tooling space under `Assets/Editor`
+## What is here today
+
+The repository currently contains a small Unity HDRP project foundation: project settings and package lockfiles, a starter scene (`Assets/OutdoorsScene.unity`) with camera/lighting/sky setup, and an Input System actions asset with player and UI action maps. These are starting points for development; the presence of action definitions does not mean a complete playable controller or simulation is implemented.
+
+There is not yet a published game build, feature-complete simulation, or automated Unity test suite. We will update this section as those become available rather than implying they already exist.
+
+## Direction
+
+The goal is to grow SpaceSim into a space-simulation project through small, reviewable milestones. The initial priorities are:
+
+1. Define and document the core experience and first playable milestone.
+2. Build a minimal, reproducible gameplay loop and explain how to try it.
+3. Develop simulation and navigation systems in focused, testable increments.
+4. Add screenshots, builds, and verification instructions when there is something useful to showcase.
+5. Keep the project approachable to contributors through clear issues and pull requests.
+
+Have an idea? [Open an issue](https://github.com/Daredaevil/SpaceSim/issues) to discuss it before taking on a large change.
 
 ## Getting started
 
 ### Requirements
 
-- Unity `6000.6.0f1`
-- Git with Git LFS support if future project assets require it
-- A desktop platform supported by the installed Unity version
+- Unity Hub and Unity Editor `6000.6.0f1` (see `ProjectSettings/ProjectVersion.txt`).
+- Git. Git LFS is only needed if assets added in the future require it.
+- A desktop system supported by this Unity Editor version.
 
-### Open the project
-
-Clone the repository:
+### Open in Unity
 
 ```bash
 git clone https://github.com/Daredaevil/SpaceSim.git
 cd SpaceSim
 ```
 
-Open the repository folder in Unity Hub using the Unity version listed in `ProjectSettings/ProjectVersion.txt`. After the project imports, open the available scene under `Assets` and press Play.
+In Unity Hub, choose **Add > Add project from disk**, select the cloned folder, and open it with the specified Unity version. Allow package resolution and asset import to finish. The starter scene is `Assets/OutdoorsScene.unity`.
 
-## Repository structure
+This repository is currently a development foundation, so opening the scene is not the same as launching a finished game.
 
-- `Assets/` — scenes, input actions, editor tools, and project content
-- `Packages/` — Unity package manifest and lock file
-- `ProjectSettings/` — Unity editor and project configuration
+## Repository map
 
-Generated directories such as `Library/`, `Temp/`, `Obj/`, and `Builds/` should not be committed.
+```text
+Assets/             Unity scenes, settings, input actions, and project content
+Packages/           Package manifest and lockfile
+ProjectSettings/    Unity project and editor configuration
+.github/            Issue and pull request templates
+CLAUDE.md           Project-specific instructions for Claude Code and contributors
+CONTRIBUTING.md     Contribution workflow and repository conventions
+LICENSE             MIT license for the repository's original code
+```
 
-## Roadmap
+Unity-generated folders such as `Library/`, `Temp/`, `Obj/`, and local build output should remain untracked. Keep Unity `.meta` files with their assets.
 
-The initial direction is to grow the project into a coherent space-simulation experience. Near-term areas include:
+## Working with Claude and other AI assistants
 
-- Defining the core player and simulation loop
-- Expanding navigation and input systems
-- Building a more complete space environment
-- Adding documentation and reproducible test scenes
-- Establishing performance and content contribution guidelines
+AI assistance is intended to help the maintainer move this project forward responsibly—not to claim features or testing that do not exist. Planned useful tasks include exploring design alternatives, implementing small Unity/C# changes, reviewing diffs, improving documentation, and helping create focused tests as the project gains testable systems. The maintainer remains responsible for decisions, code review, licensing, and validating changes in Unity.
 
-Ideas and proposals are welcome in GitHub Issues.
+AI-generated changes should be treated like any other contribution: keep them scoped, review the complete diff, and verify them in the Editor where appropriate. Do not provide private credentials, secrets, or personal data to an assistant. See [`CLAUDE.md`](CLAUDE.md) for repository-specific working guidance. This section describes intended use; it does not claim that Claude has already been used to build the current project.
 
 ## Contributing
 
-Contributions are welcome, especially for focused improvements to project tooling, documentation, input, and reusable gameplay systems. Please read [CONTRIBUTING.md](CONTRIBUTING.md) before opening a pull request.
+Contributions and constructive feedback are welcome. Start with [CONTRIBUTING.md](CONTRIBUTING.md), check existing [issues](https://github.com/Daredaevil/SpaceSim/issues), and use the repository's issue and pull request templates. For larger gameplay or architecture proposals, please discuss the approach in an issue first.
 
-## License
+## License and third-party content
 
-SpaceSim is released under the [MIT License](LICENSE). Third-party Unity packages, assets, and other dependencies remain under their respective licenses.
+Original repository code and documentation are provided under the [MIT License](LICENSE). Unity, packages, templates, and any third-party assets remain subject to their own terms and licenses; the repository's MIT license does not relicense those materials. Please document the source and license of any third-party content added to the project.
